@@ -1,0 +1,7 @@
+Date,Type,Name,Ticker,Qty,Price,FX Rate,Tax,Commission,Cashflow,Cumulative Balance,Notes
+15/06/2020,Buy,Walt Disney Co,DIS,16,116.56,1,0,0,-1864.95,198.23,
+15/06/2020,Buy,Tesla,TSLA,30,64.5,1,0,0,-1934.92,2063.18,
+15/06/2020,Deposit,,,0,0,1,0,0,10000,10000,
+16/06/2020,Buy,Microsoft,MSFT,8,194.33,1,0,1.26,-1555.9,208.83,
+19/06/2020,Sell,Microsoft,MSFT,-4,195.45,1,0.03,0,781.77,3096.91,
+03/08/2020,Withdrawal,,,0,0,1,0,0,-1000,2096.56,

@@ -1,0 +1,4 @@
+﻿Date,Type,Name,Ticker,Qty,Price,Tax,Cashflow,FX Rate,Commission,Cumulative Balance,Notes
+06/12/2024,Sell,Park-Ohio Holdings,PKOH,-1,24.57,0,24.33,1,0,0,
+21/11/2024,Buy,Park-Ohio Holdings,,1,25.62,0,-25.62,1,0,0,
+11/11/2024,Deposit,,,,,0,50,1,0,0,
